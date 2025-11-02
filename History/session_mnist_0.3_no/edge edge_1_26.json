@@ -1,0 +1,14 @@
+{
+    "date": "2024-05-28T10:05:13.912981",
+    "model": "QmXdhtGGVQ7vnZGLwkn3Qfa2qm6VsmmikPRe9H9saMVamW",
+    "duration": 0.94139,
+    "epochs": 10,
+    "TrainError": 2.071641206741333,
+    "TrainAccuracy": 0.49122807017543857,
+    "TrainF1": 0.3415452065337649,
+    "TestError": 2.342313289642334,
+    "TestAccuracy": 0.13333333333333333,
+    "TestF1": 0.045714285714285714,
+    "FL_session": 1,
+    "FL_round": 0
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "date": "2024-05-28T16:16:30.144012",
+        "model": "QmRT45cV8sDy9Pqab3toqsAQeAWrYqzfqNDmohXXu2Sbj9",
+        "duration": 0.608546,
+        "epochs": 10,
+        "TrainError": 1.8651782274246216,
+        "TrainAccuracy": 0.5857142857142857,
+        "TrainF1": 0.4756473226022098,
+        "TestError": 1.988860845565796,
+        "TestAccuracy": 0.4857142857142857,
+        "TestF1": 0.36925170068027213,
+        "FL_session": 1,
+        "FL_round": 0
+    },
+    {
+        "date": "2024-05-28T16:29:46.602629",
+        "model": "QmUThkMCDpWb5o89JeA4LSUVNoQAw43cRQZng7M2aoie22",
+        "duration": 7.716606,
+        "epochs": 10,
+        "TrainError": 1.548376590013504,
+        "TrainAccuracy": 0.9285714285714286,
+        "TrainF1": 0.9270562610089276,
+        "TestError": 1.6103228330612183,
+        "TestAccuracy": 0.8857142857142857,
+        "TestF1": 0.892574568288854,
+        "FL_session": 1,
+        "FL_round": 1
+    },
+    {
+        "date": "2024-05-28T16:35:25.091028",
+        "model": "QmTQizebMUBdCNnHCdBHWNhxv7UKVHs1khUsWBhHDmSqJ4",
+        "duration": 13.588104,
+        "epochs": 10,
+        "TrainError": 1.5341776609420776,
+        "TrainAccuracy": 0.9428571428571428,
+        "TrainF1": 0.9439524305665681,
+        "TestError": 1.6498609781265259,
+        "TestAccuracy": 0.8285714285714286,
+        "TestF1": 0.814638060352346,
+        "FL_session": 1,
+        "FL_round": 2
+    },
+    {
+        "date": "2024-05-28T16:42:21.067205",
+        "model": "QmV9B64BobVtVqsLeR8tJ2vnDwcvMGT6jD42tCodDpSBrR",
+        "duration": 1.285026,
+        "epochs": 10,
+        "TrainError": 1.5182081758975983,
+        "TrainAccuracy": 0.9571428571428572,
+        "TrainF1": 0.95771008370288,
+        "TestError": 1.5929549932479858,
+        "TestAccuracy": 0.8857142857142857,
+        "TestF1": 0.8870190127332983,
+        "FL_session": 1,
+        "FL_round": 3
+    }
+]

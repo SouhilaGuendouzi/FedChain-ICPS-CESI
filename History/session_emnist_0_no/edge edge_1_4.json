@@ -1,0 +1,30 @@
+[
+    {
+        "date": "2024-05-28T14:01:49.323860",
+        "model": "QmetcHZ7Rfr4pLXdB23svFrfR2Ttu7icgLKTdgMFGe9ndg",
+        "duration": 0.345764,
+        "epochs": 10,
+        "TrainError": 2.208142042160034,
+        "TrainAccuracy": 0.17307692307692307,
+        "TrainF1": 0.097985347985348,
+        "TestError": 2.2204906940460205,
+        "TestAccuracy": 0.3076923076923077,
+        "TestF1": 0.15384615384615385,
+        "FL_session": 1,
+        "FL_round": 0
+    },
+    {
+        "date": "2024-05-28T14:09:16.070697",
+        "model": "Qmf2gTt98ove7St4PMVFzak4en5iUseWY3PZSMF26c9sVo",
+        "duration": 2.259143,
+        "epochs": 10,
+        "TrainError": 1.8865538239479065,
+        "TrainAccuracy": 0.4230769230769231,
+        "TrainF1": 0.37296933835395374,
+        "TestError": 1.9029866456985474,
+        "TestAccuracy": 0.46153846153846156,
+        "TestF1": 0.45641025641025645,
+        "FL_session": 1,
+        "FL_round": 1
+    }
+]
