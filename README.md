@@ -78,3 +78,37 @@ python FedChain.py --id 5 --cpuMips 3000 --task mnist --number_of_edges 50
 | `--history` | `str` | `'History'` | Directory path for saving model versions and training history. |
 | `--user` | `str` | `'bguendouzi'` | Project administrator or user name. |
 | `--do_it` | `bool` | `False` | Whether to execute the FedChain consensus mechanism. |
+
+
+## ⚙️ Device Configuration
+
+Before launching any training phase, the project automatically detects the best available hardware device (GPU, Apple M-Series chip, or CPU) to execute the computations efficiently.
+
+The device selection logic is handled as follows:
+
+```python
+os.environ['CUDA_LAUNCH_BLOCKING'] = '1'
+use_cuda = torch.cuda.is_available()
+use_mps = torch.backends.mps.is_available()
+
+if use_cuda:
+    device = torch.device("cuda")
+elif use_mps:
+    device = torch.device("mps")
+else:
+    device = torch.device("cpu")
+```
+
+## 🧩 Registration Phase
+
+To execute the **registration phase** of the FedChain framework, simply run the following command from the project root directory:
+
+```bash
+python FedChain-Registration.py
+```
+```bash
+python FedChain-Registration.py
+```
+```bash
+python FL-Base-PoW.py
+```
