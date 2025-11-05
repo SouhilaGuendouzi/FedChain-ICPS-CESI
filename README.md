@@ -45,3 +45,36 @@ ipfs init
 ```bash
 ipfs daemon
 ```
+### ⚙️ Configuration Options (options.py)
+
+The options.py file defines all configurable parameters for the FedChain project.
+It uses Python’s built-in argparse library to parse command-line arguments, allowing you to easily modify the behavior of the system without changing the source code. You can start a simulation or an edge entity with custom parameters directly from the terminal:
+```bash
+python FedChain.py --id 5 --cpuMips 3000 --task mnist --number_of_edges 50
+```
+### 🔹 Description of Arguments
+
+| Argument | Type | Default | Description |
+|-----------|------|----------|-------------|
+| `--id` | `int` | `1` | Unique identifier of the edge entity. |
+| `--ipAddress` | `str` | `'localhost'` | IP address of the edge server. |
+| `--port` | `int` | `2500` | TCP port used for edge–fog communication. |
+| `--latitude` | `float` | `0.0` | Geographical latitude of the edge node. |
+| `--longitude` | `float` | `0.0` | Geographical longitude of the edge node. |
+| `--cpuMips` | `int` | `1000` | CPU processing capacity in MIPS (Million Instructions Per Second). |
+| `--ramGB` | `int` | `4` | RAM capacity of the edge node (in GB). |
+| `--storageGB` | `int` | `500` | Local storage size (in GB). |
+| `--latencyMs` | `int` | `10` | Network latency between edge and fog (in ms). |
+| `--networkB` | `int` | `100` | Network bandwidth in Mbps. |
+| `--AiTask` | `str` | `'task1'` | AI task assigned to the edge node. |
+| `--portFlask` | `int` | `8080` | Port number of the Flask web server running on the edge. |
+| `--portIpfs` | `int` | `5001` | Port number of the IPFS node for decentralized storage. |
+| `--nbR` | `int` | `200` | Number of request transactions in the local blockchain. |
+| `--bsize` | `int` | `20` | Block size for blockchain transactions. |
+| `--task` | `str` | `'mnist'` | Machine-learning task or dataset used for training. |
+| `--number_of_edges` | `int` | `20` | Total number of edges participating in the federated learning process. |
+| `--malicious_edges` | `float` | `0.2` | Fraction of malicious or adversarial edge nodes. |
+| `--trust` | `int` | `20` | Number of trusted edges used in the consensus mechanism. |
+| `--history` | `str` | `'History'` | Directory path for saving model versions and training history. |
+| `--user` | `str` | `'bguendouzi'` | Project administrator or user name. |
+| `--do_it` | `bool` | `False` | Whether to execute the FedChain consensus mechanism. |
